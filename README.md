@@ -1,12 +1,12 @@
 # Scrapear Datos Google Maps (n8n Workflow)
 
-Workflow de **n8n** que realiza una búsqueda en Google Maps y extrae las URLs de los sitios web encontrados en los resultados.
+Workflow de n8n que realiza una búsqueda en Google Maps y extrae las URLs de los sitios web encontrados en los resultados.
 
 ##  Descripción
 
-Este workflow automatiza la extracción de URLs de negocios listados en Google Maps para una búsqueda determinada (por defecto: `consultoria seo barcelona`). El resultado final es una lista de URLs únicas, sin duplicados.
+Este workflow automatiza la extracción de URLs de negocios listados en Google Maps para una búsqueda determinada El resultado final es una lista de URLs únicas, sin duplicados.
 
-## 🔧 Nodos del workflow
+## Nodos del workflow
 
 | # | Nodo | Tipo | Función |
 |---|------|------|---------|
